@@ -1,0 +1,6 @@
+Step / Topic,Task type,Dataset used,Key metric,Result achieved,Run time (this notebook)
+1 - ANN,Binary classification (tabular),"Breast Cancer Wisconsin, 569 rows x 30 features",Accuracy,96.49%,7 sec
+2 - OpenCV,Image preprocessing,"5 images (cup, flower, horse, coin, rocket)",N/A,5 images x 5 operations saved,2 sec
+3 - CNN,Image classification (10 classes),"Fashion-MNIST, 20,000 train / 4,000 test",Accuracy,88.25%,44 sec
+4 - RNN (LSTM),Text classification,"IMDB reviews, 10,000 train / 5,000 test",Accuracy,81.20%,34 sec
+5 - Transformers,Inference (sentiment + NER),20 own product reviews + 5 NER sentences,Accuracy (manually checked),not run yet (needs internet for Hugging Face),-
